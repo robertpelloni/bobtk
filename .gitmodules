@@ -28,3 +28,21 @@
 [submodule "refs/Arke"]
 	path = refs/Arke
 	url = https://github.com/Koimsurai/Arke.git
+[submodule "refs/gwen"]
+	path = refs/gwen
+	url = https://github.com/robertpelloni/GWEN.git
+[submodule "refs/ratatui"]
+	path = refs/ratatui
+	url = https://github.com/ratatui/ratatui.git
+[submodule "refs/ftxui"]
+	path = refs/ftxui
+	url = https://github.com/ArthurSonzogni/FTXUI.git
+[submodule "refs/textual"]
+	path = refs/textual
+	url = https://github.com/Textualize/textual.git
+[submodule "refs/tcell"]
+	path = refs/tcell
+	url = https://github.com/gdamore/tcell.git
+[submodule "refs/notcurses"]
+	path = refs/notcurses
+	url = https://github.com/dankamongmen/notcurses.git
