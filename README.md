@@ -1,2 +1,43 @@
 # btk
-bobui/btk — super toolkit library unifying bcs, bqt, bgtk with simultaneous cross-ports for each major language. Staging: reference submodules + builder prompt.
+
+**bobui / btk — the super toolkit library.**
+
+Status: **STAGING (2026-12-18)** — repository created and reference submodules
+pinned under Robert's Dec 18, 2026 direction. No code merging has been done;
+merging starts only after this staging is reported.
+
+btk is the unification of the bcs / bqt / bgtk line into one super toolkit
+library, with simultaneous cross-ports for each major language
+(C, C++, Rust, Go, C#, Java, TypeScript, Python). **bobui** is the display
+name of its UI layer. The build instructions live in
+[BUILDER-PROMPT.md](BUILDER-PROMPT.md).
+
+## Reference submodules (`refs/`)
+
+| Path | Source | Pin |
+|---|---|---|
+| refs/bcs | robertpelloni/bcs | fd8d7d008474b451de85abdde87e069c3427d8cf |
+| refs/bqt | robertpelloni/bqt | d0ddf3517913daca8836841614fa70e1b4cdddd4 |
+| refs/bgtk | robertpelloni/bgtk | fbb446c9bbe8e200b703b6437d5bc20a064d1392 |
+| refs/bobfilez | robertpelloni/bobfilez | 55ae87d158918d4f4ee24c1d9f5f92bfd2f7e5e6 |
+| refs/omniaudio | robertpelloni/omniaudio | 809314d74ff4454e8c2d7045a3c99951b3396c8e |
+| refs/omnimesh | robertpelloni/omnimesh | b3ddc792569f591442525e61a219af59f845bf05 |
+| refs/omniinput | robertpelloni/omniinput | e1e61ec1dcb7e2cef9289eefbbad22f117465a0a |
+| refs/native-fy | robertpelloni/native-fy | f1b1b72ff704c75101615ec11d1027c59fcb579e |
+| refs/glint | shadijhade/glint | fea4e9d3386ed3a2d57d8be183967238abda8fa1 |
+| refs/Arke | Koimsurai/Arke | 668e68e00d06edbff20f2ff7a1b750d2bdcd505e |
+
+Pins verified live on 2026-12-18. glint and Arke are pinned at the exact
+commits bobfilez references them at. The registry for this program is the
+explorerexedecompiled lane's split registry
+(`~/workspace/explorer-os-split/SPLIT-REGISTRY.md`, §5).
+
+## Program order
+
+1. btk staging (this repo) + **blib** companion repo — the other major UI
+   libraries given the same improve/mix/rename treatment.
+2. Merge of the lines as bobui/bui/btk.
+3. **bobwm** — window manager rebuilt with bobui/btk (gtk, kde, and
+   explorer.exe references).
+4. **Explorer redo** — explorer.exe reversed via the private 19045 corpus and
+   redone clean-room with bobui.

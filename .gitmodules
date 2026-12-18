@@ -1,0 +1,30 @@
+[submodule "refs/bcs"]
+	path = refs/bcs
+	url = https://github.com/robertpelloni/bcs.git
+[submodule "refs/bqt"]
+	path = refs/bqt
+	url = https://github.com/robertpelloni/bqt.git
+[submodule "refs/bgtk"]
+	path = refs/bgtk
+	url = https://github.com/robertpelloni/bgtk.git
+[submodule "refs/bobfilez"]
+	path = refs/bobfilez
+	url = https://github.com/robertpelloni/bobfilez.git
+[submodule "refs/omniaudio"]
+	path = refs/omniaudio
+	url = https://github.com/robertpelloni/omniaudio.git
+[submodule "refs/omnimesh"]
+	path = refs/omnimesh
+	url = https://github.com/robertpelloni/omnimesh.git
+[submodule "refs/omniinput"]
+	path = refs/omniinput
+	url = https://github.com/robertpelloni/omniinput.git
+[submodule "refs/native-fy"]
+	path = refs/native-fy
+	url = https://github.com/robertpelloni/native-fy.git
+[submodule "refs/glint"]
+	path = refs/glint
+	url = https://github.com/shadijhade/glint.git
+[submodule "refs/Arke"]
+	path = refs/Arke
+	url = https://github.com/Koimsurai/Arke.git
