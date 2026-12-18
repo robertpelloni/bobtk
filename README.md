@@ -41,3 +41,14 @@ explorerexedecompiled lane's split registry
    explorer.exe references).
 4. **Explorer redo** — explorer.exe reversed via the private 19045 corpus and
    redone clean-room with bobui.
+
+## Added Dec 18, 2026 — TUI/GWEN portable families (Robert's ruling)
+
+| Path | Source | Pin |
+|---|---|---|
+| refs/gwen | robertpelloni/GWEN | d4e2ebcc68a4eb456d20993562f47322acd906a4 |
+| refs/ratatui | ratatui/ratatui | 87dd4e3b853bd2edc622112243c00deae1f47590 |
+| refs/ftxui | ArthurSonzogni/FTXUI | 51cb501b1b755e8d29e82507d6758542dae7142c |
+| refs/textual | Textualize/textual | f69e7d783f28bea326823a6a8d03ac7c2f4e6a18 |
+| refs/tcell | gdamore/tcell | fd2decc29b3c2e093b1024cdf95c999e91b94fa0 |
+| refs/notcurses | dankamongmen/notcurses | 96416359253d88b6cf0d51fa255bf706594cb136 |
