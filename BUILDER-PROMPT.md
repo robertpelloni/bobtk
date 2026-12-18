@@ -61,3 +61,45 @@ bcs / bqt / bgtk line, with **bobui** as the display name of its UI layer.
 - **The Explorer redo** — explorer.exe reversed (private corpus) and redone
   clean-room with bobui, its file operations on BobCore.
 - **bobfilez** — consumer #1 of the shell components, on its own roadmap.
+
+---
+
+## Build instructions — added Dec 18, 2026 (documentation only; no build run)
+## Toolchain
+CMake >= 3.25 + Ninja as the superbuild spine; Qt 6 SDK for the Qt-line
+references; cargo (stable Rust), Go, .NET SDK, JDK, Node + TypeScript, and
+Python 3 for the per-language shells. Each ingredient keeps its own native
+build (see below) — the superbuild orchestrates, it does not replace them.
+
+## Build order (against the pinned references)
+1. Ingredient lines first, each built standalone at its pin: `bcs/`
+   (C#/WPF-era + later lines), `bqt/` (Qt), `bgtk/` (GTK) — prove each one
+   builds and passes its own tests before any combining starts.
+2. In-house references next: `bobfilez/` (the consumer-#1 shell material),
+   `omniaudio/`, `omnimesh/`, `omniinput/`, `native-fy/` (Rust UI line).
+3. Reference-only inputs (glint, Arke, and the blib library set) are read
+   for the combine, never built into this repo's tree directly.
+4. The combined toolkit: one language-neutral core contract, then the
+   per-language shells in the port matrix order — C, C++, Rust, Go, C#,
+   Java, TypeScript, Python — each landing with its parity tests in the
+   same commit.
+
+## Entry points
+Top-level `CMakeLists.txt` superbuild (to be authored as the first build
+task) with one target per ingredient and per shell; per-language manifests
+(`Cargo.toml`, `go.mod`, `package.json`, `pyproject.toml`) at the shell
+roots once the combine starts.
+
+## Verification a builder runs first
+1. Pin audit: every gitlink in the tree matches `.gitmodules` and the
+   registry (SPLIT-REGISTRY.md §5) exactly.
+2. Licence inventory across all references before any code is absorbed.
+3. Each ingredient's own test suite green standalone — a red ingredient is
+   fixed or reported, never combined over.
+
+**Standing constraints on any future build:** the pinned references are
+read-only inputs — never edit inside a submodule; all combined code lands in
+this repo's own tree. Licences are load-bearing: record provenance per
+component before absorbing anything. Any failure stops and is reported;
+nothing is claimed built on the strength of a command merely having run —
+verification output is the evidence.
