@@ -3,8 +3,8 @@
 > **Provenance — read first.** Robert (Dec 18, 2026) directed that this
 > builder prompt be based on **bob prompt #1**. The canonical text was
 > searched for on Dec 18, 2026 and initially not located; later that day
-> Robert identified it: **prompts.txt** (10,181 bytes, SHA-256
-> 7ead75eaad3655f5fd28f05f863da9478c1f4af618da4aae70c8c29ee8b316ae) — a rewritten,
+> Robert identified it: **prompts.txt** (13,170 bytes, SHA-256
+> eadb1ac0258f0b376a914ef4eb6907750c9671f63719e8f0fcd9b472d3c14e04) — a rewritten,
 > updated edition — and confirmed Dec 18, 2026: "it is the correct updated
 > builder prompt." It is therefore placed verbatim in the slot below as
 > the base of this prompt; everything after it is its project-specific
