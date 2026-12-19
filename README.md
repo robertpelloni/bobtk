@@ -12,6 +12,19 @@ library, with simultaneous cross-ports for each major language
 name of its UI layer. The build instructions live in
 [BUILDER-PROMPT.md](BUILDER-PROMPT.md).
 
+## Merge — blib absorbed (Dec 18, 2026)
+
+Robert ruled Dec 18, 2026: **btk + blib merge — approved.** blib's 19 `libs/`
+reference submodules (qtbase, qtdeclarative, gtk, kwidgetsaddons, kxmlgui,
+JUCE, ultimatepp, wxWidgets, imgui, flutter, Avalonia, JavaFX, WinUI, slint,
+lvgl, electron, tauri, raylib, and the upstream matt-attack/GWEN) now live
+here under `libs/`, at the same pins blib carried. blib's `family/` set
+(bcs / bqt / bgtk) duplicated this repo's `refs/` entries at identical pins
+and was not duplicated. Note the two GWENs are distinct: `refs/gwen` is
+Robert's robertpelloni/GWEN; `libs/gwen` is the upstream matt-attack/GWEN.
+Combined reference set: **35 submodules** (16 `refs/` + 19 `libs/`). The blib
+repository is retained as archived reference history.
+
 ## Reference submodules (`refs/`)
 
 | Path | Source | Pin |

@@ -201,3 +201,11 @@ this repo's own tree. Licences are load-bearing: record provenance per
 component before absorbing anything. Any failure stops and is reported;
 nothing is claimed built on the strength of a command merely having run —
 verification output is the evidence.
+
+## Merge note — Dec 18, 2026
+
+Robert approved the btk + blib merge on Dec 18, 2026. blib's 19 `libs/`
+reference submodules were absorbed into this repo under `libs/` at their
+existing pins; its `family/` set duplicated `refs/` and was not duplicated.
+Combined reference set: 35 submodules. Robert also approved renaming this
+repo btk -> bobtk (see README). The base prompt slot above is unchanged.

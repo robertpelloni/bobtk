@@ -46,3 +46,60 @@
 [submodule "refs/notcurses"]
 	path = refs/notcurses
 	url = https://github.com/dankamongmen/notcurses.git
+[submodule "libs/qtbase"]
+	path = libs/qtbase
+	url = https://github.com/qt/qtbase.git
+[submodule "libs/qtdeclarative"]
+	path = libs/qtdeclarative
+	url = https://github.com/qt/qtdeclarative.git
+[submodule "libs/gtk"]
+	path = libs/gtk
+	url = https://github.com/GNOME/gtk.git
+[submodule "libs/kwidgetsaddons"]
+	path = libs/kwidgetsaddons
+	url = https://github.com/KDE/kwidgetsaddons.git
+[submodule "libs/kxmlgui"]
+	path = libs/kxmlgui
+	url = https://github.com/KDE/kxmlgui.git
+[submodule "libs/juce"]
+	path = libs/juce
+	url = https://github.com/juce-framework/JUCE.git
+[submodule "libs/ultimatepp"]
+	path = libs/ultimatepp
+	url = https://github.com/ultimatepp/ultimatepp.git
+[submodule "libs/wxwidgets"]
+	path = libs/wxwidgets
+	url = https://github.com/wxWidgets/wxWidgets.git
+[submodule "libs/flutter"]
+	path = libs/flutter
+	url = https://github.com/flutter/flutter.git
+[submodule "libs/imgui"]
+	path = libs/imgui
+	url = https://github.com/ocornut/imgui
+[submodule "libs/avalonia"]
+	path = libs/avalonia
+	url = https://github.com/AvaloniaUI/Avalonia.git
+[submodule "libs/javafx"]
+	path = libs/javafx
+	url = https://github.com/openjdk/jfx.git
+[submodule "libs/winui"]
+	path = libs/winui
+	url = https://github.com/microsoft/microsoft-ui-xaml.git
+[submodule "libs/slint"]
+	path = libs/slint
+	url = https://github.com/slint-ui/slint.git
+[submodule "libs/lvgl"]
+	path = libs/lvgl
+	url = https://github.com/lvgl/lvgl.git
+[submodule "libs/electron"]
+	path = libs/electron
+	url = https://github.com/electron/electron.git
+[submodule "libs/tauri"]
+	path = libs/tauri
+	url = https://github.com/tauri-apps/tauri.git
+[submodule "libs/raylib"]
+	path = libs/raylib
+	url = https://github.com/raysan5/raylib.git
+[submodule "libs/gwen"]
+	path = libs/gwen
+	url = https://github.com/matt-attack/GWEN.git
