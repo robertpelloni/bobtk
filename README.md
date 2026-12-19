@@ -1,6 +1,6 @@
-# btk
+# bobtk
 
-**bobui / btk — the super toolkit library.**
+**bobui / bobtk — the super toolkit library.** (Renamed from `btk` on Dec 18, 2026, per Robert's approval.)
 
 Status: **STAGING (2026-12-18)** — repository created and reference submodules
 pinned under Robert's Dec 18, 2026 direction. No code merging has been done;
