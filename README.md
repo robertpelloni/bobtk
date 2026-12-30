@@ -7,6 +7,7 @@
 Layer 1 of BDK. bobtk is the unification of the bcs / bqt / bgtk toolkit line into one super-toolkit, and on Dec 18, 2026 it absorbed **blib** (Robert's ruling): blib's 19 `libs/` references now live here at the pins blib carried, and the blib repository is retained as archived history. Two distinct GWENs are kept apart on purpose: `refs/gwen` is Robert's robertpelloni/GWEN; `libs/gwen` is the upstream matt-attack/GWEN.
 
 Scope: the toolkit every BDK layer above builds on — widgets, UI primitives, and the TUI/GWEN families — designed as generic, standalone, reusable UI infrastructure. No code merging has been done; the references below are the staged ingredients.
+
 **Build state: PARKED by Robert's standing ruling.** The BDK build is parked — the structure below is intact and held for the build when Robert authorizes it. Parked is not abandoned, and nothing in this repository is under active development.
 
 **Program:** BDK (Bob Development Kit), United Beats Technology Company (United Beats LLC). Layer record: the BDK split registry, held by the BDK hub lane.
